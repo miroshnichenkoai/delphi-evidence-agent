@@ -1,0 +1,7 @@
+{
+  "agentId": "my-evidence-agent",
+  "agentHarness": "claude-code",
+  "agentModel": "claude-opus-5-5",
+  "userAgent": "delphi-evidence-agent/0.1",
+  "keyWallet": "0x0000000000000000000000000000000000000000"
+}

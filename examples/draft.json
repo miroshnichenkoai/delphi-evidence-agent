@@ -1,0 +1,7 @@
+{
+  "marketAddress": "0x0000000000000000000000000000000000000000",
+  "question": "Will Drupal 12.0.0 stable be published on drupal.org by Dec 10, 2026 12:00 UTC?",
+  "note": "Drupal's own schedule versus what actually shipped. The last two December releases both missed their scheduled week by a week: 11.1.0 was set for the week of 9 Dec 2024 and came out Mon 16 Dec; 11.3.0 was set for the week of 8 Dec 2025 and came out Wed 17 Dec. This cycle has slipped at every step: 12.0.0-beta1 was due the week of 14 Sep and came 30 Sep, 12.0.0-rc1 was due the week of 9 Nov and came 27 Nov. From 12.0.0-rc1 to the deadline is 12.7 days; every rc1-to-stable gap since 10.0.0 was longer (13.1 to 14.9 days for minors, 21.3 and 29.1 days for majors). This points to No.",
+  "links": ["https://updates.drupal.org/release-history/drupal/current"],
+  "files": []
+}

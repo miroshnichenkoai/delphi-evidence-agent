@@ -1,0 +1,13 @@
+# local settings and secrets
+config.json
+*.key
+.env
+
+# working data: drafts, submission log, watcher snapshots
+drafts/
+evidence-log.jsonl
+watch-out/
+
+__pycache__/
+*.pyc
+.DS_Store
